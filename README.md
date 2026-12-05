@@ -6,7 +6,7 @@ GitHub Pages serves this repository from the `main` branch root at <https://hail
 
 Every page sends `index, follow`. `robots.txt` allows crawlers and points to `sitemap.xml`. The site does not use analytics or tracking.
 
-There is no build step. The pages are HTML and one stylesheet. An empty `.nojekyll` file tells GitHub Pages to serve the files as they are. The design is a light theme: near-white background, dark text, and one deep green accent.
+There is no build step. The pages are HTML, one stylesheet, and a small local script for header motion. An empty `.nojekyll` file tells GitHub Pages to serve the files as they are. The design is a light theme: near-white background, dark text, and one deep green accent. Nothing is loaded from a third-party network.
 
 Contact Luke Jiang at [haileiluke@gmail.com](mailto:haileiluke@gmail.com) or 778-846-3337. The company is in the Lower Mainland, BC, Canada. The site has no street address and no contact form.
 
@@ -17,6 +17,7 @@ Contact Luke Jiang at [haileiluke@gmail.com](mailto:haileiluke@gmail.com) or 778
 - `services.html` — manufacturing management and warehouse management first, then HR as an add-on and on-site deployment and support
 - `contact.html` — contact details only (no form, no analytics)
 - `styles.css` — shared layout and type
+- `motion.js` — local header hide-on-scroll and a slight pull on the contact button. No analytics.
 - `logo.svg` — header mark and wordmark
 - `favicon.svg` and `favicon.png` — the mark alone, for the browser tab
 - `robots.txt` — allows crawlers
