@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 36" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Highlight Software</title>
+  <g transform="translate(0 2)">
+    <rect width="32" height="32" rx="8" fill="#e6f3ef"/>
+    <path d="M7.5 22.8 L23.2 11.2" fill="none" stroke="#1b4f45" stroke-width="6.25" stroke-linecap="round"/>
+    <path d="M10 19.6 L20.6 11.8" fill="none" stroke="#8fd4c2" stroke-width="2.15" stroke-linecap="round"/>
+  </g>
+  <text x="42" y="23.5" fill="#1c1b19" font-family="Segoe UI, system-ui, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.3">Highlight Software</text>
+</svg>

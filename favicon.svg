@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#f6f5f2"/>
-  <rect x="5" y="5" width="22" height="22" fill="none" stroke="#1b4f45" stroke-width="1.5"/>
-  <rect x="12" y="12" width="8" height="8" fill="#1b4f45"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Highlight Software">
+  <rect width="32" height="32" rx="8" fill="#e6f3ef"/>
+  <path d="M7.5 22.8 L23.2 11.2" fill="none" stroke="#1b4f45" stroke-width="6.25" stroke-linecap="round"/>
+  <path d="M10 19.6 L20.6 11.8" fill="none" stroke="#8fd4c2" stroke-width="2.15" stroke-linecap="round"/>
 </svg>
