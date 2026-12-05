@@ -1,0 +1,3 @@
+# Draft site. Do not index or follow.
+User-agent: *
+Disallow: /
