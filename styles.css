@@ -331,7 +331,6 @@ a {
 }
 
 .highlight h3,
-.person h3,
 .card h2 {
   font-size: 1.35rem;
   letter-spacing: -0.03em;
@@ -351,7 +350,6 @@ a {
 }
 
 .highlight p,
-.person p,
 .card p,
 .card li {
   color: var(--muted);
@@ -442,18 +440,11 @@ a {
   font-size: 1.35rem;
 }
 
-#team-title {
-  font-size: clamp(2rem, 4vw, 2.75rem);
-  margin-bottom: 1.5rem;
+.block .prose h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.85rem;
 }
 
-.team {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-}
-
-.person,
 .card {
   border: 1px solid var(--line);
   padding: 1.35rem 1.3rem 1.45rem;
@@ -464,33 +455,11 @@ a {
   gap: 0.75rem;
 }
 
-.person.founder {
-  max-width: 26rem;
-}
-
 @media (hover: hover) {
-  .person:hover,
   .card:hover {
     border-color: #c9d9d4;
     box-shadow: 0 1px 2px rgba(28, 27, 25, 0.05), 0 16px 36px rgba(28, 27, 25, 0.08);
   }
-}
-
-.person .eyebrow {
-  margin-bottom: 0;
-}
-
-.avatar {
-  width: 2.75rem;
-  height: 2.75rem;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--line);
-  background: var(--accent-soft);
-  color: var(--accent-deep);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
 }
 
 .cards {
@@ -562,7 +531,6 @@ a {
     justify-content: start;
   }
 
-  .team,
   .cards {
     grid-template-columns: 1fr;
   }
