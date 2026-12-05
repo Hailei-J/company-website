@@ -1,3 +1,4 @@
-# Draft site. Do not index or follow.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://hailei-j.github.io/company-website/sitemap.xml
