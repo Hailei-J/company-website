@@ -1,16 +1,18 @@
-/* Draft site for [Company Name].
+/* Highlight Software draft site.
    One stylesheet for every page. No external assets. */
 
 :root {
-  color-scheme: dark;
-  --bg: #0e0d0b;
-  --raised: #171511;
-  --ink: #f4efe6;
-  --muted: #b3aa9c;
-  --line: rgba(244, 239, 230, 0.14);
-  --sand: #e3c98a;
-  --sand-bright: #f0ddb0;
-  --ink-on-sand: #221d14;
+  color-scheme: light;
+  --bg: #f6f5f2;
+  --paper: #ffffff;
+  --ink: #1c1b19;
+  --muted: #4a463f;
+  --line: #e3dfd6;
+  --accent: #1b4f45;
+  --accent-deep: #143d36;
+  --accent-soft: #e5f0ed;
+  --on-accent: #ffffff;
+  --shadow: 0 1px 2px rgba(28, 27, 25, 0.04), 0 10px 28px rgba(28, 27, 25, 0.06);
   --pad: clamp(1.25rem, 4vw, 2.5rem);
   --max: 1120px;
   --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -71,13 +73,13 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--sand);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--sand);
-  color: var(--ink-on-sand);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .skip {
@@ -85,8 +87,8 @@ a {
   left: var(--pad);
   top: -4rem;
   z-index: 5;
-  background: var(--sand);
-  color: var(--ink-on-sand);
+  background: var(--accent);
+  color: var(--on-accent);
   padding: 0.55rem 0.8rem;
   text-decoration: none;
   font-weight: 600;
@@ -104,9 +106,9 @@ a {
 .draft-banner {
   margin: 0;
   padding: 0.55rem var(--pad);
-  background: #16140f;
-  color: var(--sand);
-  border-bottom: 1px solid var(--line);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  border-bottom: 1px solid #d3e4df;
   text-align: center;
   font-size: 0.72rem;
   font-weight: 600;
@@ -115,6 +117,7 @@ a {
 }
 
 .site-header {
+  background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
 
@@ -155,7 +158,7 @@ a {
 }
 
 .nav a[aria-current="page"] {
-  box-shadow: inset 0 -1px 0 var(--sand);
+  box-shadow: inset 0 -1px 0 var(--accent);
 }
 
 .hero {
@@ -164,7 +167,7 @@ a {
 
 .eyebrow {
   margin-bottom: 1.25rem;
-  color: var(--muted);
+  color: var(--accent);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -172,10 +175,10 @@ a {
 }
 
 .hero h1 {
-  font-size: clamp(3.1rem, 7.6vw, 6.15rem);
-  letter-spacing: -0.048em;
-  line-height: 0.92;
-  max-width: 10em;
+  font-size: clamp(2.7rem, 6vw, 4.6rem);
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+  max-width: 14em;
 }
 
 .hero-name,
@@ -184,7 +187,8 @@ a {
 }
 
 .hero-line {
-  color: var(--sand);
+  color: var(--accent);
+  margin-top: 0.35rem;
 }
 
 .hero-grid {
@@ -214,18 +218,19 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  background: var(--sand);
-  color: var(--ink-on-sand);
+  background: var(--accent);
+  color: var(--on-accent);
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
   letter-spacing: -0.01em;
   padding: 0.85rem 1.2rem;
   border-radius: 999px;
+  box-shadow: 0 1px 2px rgba(20, 61, 54, 0.18);
 }
 
 .btn:hover {
-  background: var(--sand-bright);
+  background: var(--accent-deep);
 }
 
 .text-link {
@@ -236,7 +241,8 @@ a {
 }
 
 .text-link:hover {
-  border-bottom-color: var(--sand);
+  border-bottom-color: var(--accent);
+  color: var(--accent-deep);
 }
 
 .section {
@@ -285,6 +291,24 @@ a {
   color: var(--muted);
 }
 
+.local-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  box-shadow: var(--shadow);
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+}
+
+.local-panel h2 {
+  font-size: clamp(2rem, 4vw, 2.85rem);
+  max-width: 16ch;
+  margin-bottom: 1.25rem;
+}
+
+.local-panel .eyebrow {
+  margin-bottom: 0.85rem;
+}
+
 .highlight {
   display: grid;
   grid-template-columns: 3.5rem minmax(8rem, 0.7fr) minmax(0, 1.5fr);
@@ -299,7 +323,7 @@ a {
 }
 
 .num {
-  color: var(--sand);
+  color: var(--accent);
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -339,6 +363,7 @@ a {
 }
 
 .site-footer {
+  background: var(--paper);
   border-top: 1px solid var(--line);
   padding: 2rem 0 2.75rem;
 }
@@ -376,15 +401,16 @@ a {
 .draft-callout {
   margin: 1.5rem 0 0.5rem;
   padding: clamp(1.35rem, 3vw, 2rem);
-  background: var(--raised);
-  border: 1px solid var(--sand);
-  border-left-width: 4px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  box-shadow: var(--shadow);
 }
 
 .draft-callout h2 {
   margin: 0.4rem 0 0.75rem;
   font-size: clamp(1.85rem, 3.5vw, 2.6rem);
-  color: var(--sand-bright);
+  color: var(--accent-deep);
 }
 
 .draft-callout p {
@@ -418,16 +444,22 @@ a {
 .card {
   border: 1px solid var(--line);
   padding: 1.35rem 1.3rem 1.45rem;
-  background: transparent;
+  background: var(--paper);
+  box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
 }
 
+.person.founder {
+  max-width: 26rem;
+}
+
 @media (hover: hover) {
   .person:hover,
   .card:hover {
-    background: var(--raised);
+    border-color: #c9d9d4;
+    box-shadow: 0 1px 2px rgba(28, 27, 25, 0.05), 0 16px 36px rgba(28, 27, 25, 0.08);
   }
 }
 
@@ -441,7 +473,8 @@ a {
   display: grid;
   place-items: center;
   border: 1px solid var(--line);
-  color: var(--sand);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -486,7 +519,8 @@ a {
 }
 
 .fact a {
-  color: var(--sand-bright);
+  color: var(--accent-deep);
+  font-weight: 600;
 }
 
 .note {
@@ -520,8 +554,21 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .hero h1 {
+  .hero h1,
+  .local-panel h2 {
     max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  h1,
+  h2,
+  h3 {
+    text-wrap: wrap;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
   }
 }
 
