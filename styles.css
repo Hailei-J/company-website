@@ -1,4 +1,4 @@
-/* Highlight Software draft site.
+/* Highlight Software.
    One stylesheet for every page. No external assets. */
 
 :root {
@@ -103,19 +103,6 @@ a {
   margin-inline: auto;
 }
 
-.draft-banner {
-  margin: 0;
-  padding: 0.55rem var(--pad);
-  background: var(--accent-soft);
-  color: var(--accent-deep);
-  border-bottom: 1px solid #d3e4df;
-  text-align: center;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
 .site-header {
   position: sticky;
   top: 0;
@@ -195,7 +182,7 @@ a {
   overflow: hidden;
   display: flex;
   align-items: center;
-  min-height: calc(100dvh - 6.75rem);
+  min-height: calc(100dvh - 4.75rem);
   padding: clamp(3rem, 7vw, 5rem) 0;
 }
 
@@ -456,26 +443,6 @@ a {
   margin-top: 1.25rem;
 }
 
-.draft-callout {
-  margin: 1.5rem 0 0.5rem;
-  padding: clamp(1.35rem, 3vw, 2rem);
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--accent);
-  box-shadow: var(--shadow);
-}
-
-.draft-callout h2 {
-  margin: 0.4rem 0 0.75rem;
-  font-size: clamp(1.85rem, 3.5vw, 2.6rem);
-  color: var(--accent-deep);
-}
-
-.draft-callout p {
-  max-width: 62ch;
-  color: var(--ink);
-}
-
 .block {
   display: grid;
   grid-template-columns: minmax(8rem, 0.65fr) minmax(0, 1.7fr);
@@ -608,10 +575,6 @@ a {
 }
 
 @media (max-width: 420px) {
-  .draft-banner {
-    letter-spacing: 0.12em;
-  }
-
   .nav ul {
     gap: 0.75rem 1rem;
   }
@@ -657,8 +620,7 @@ body::before {
   .hero-line .rise:nth-child(4) { animation-delay: 0.5s; }
   .hero-line .rise:nth-child(5) { animation-delay: 0.56s; }
 
-  .page-hero h1,
-  .draft-callout {
+  .page-hero h1 {
     animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }
 }
@@ -687,7 +649,6 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   .rise,
   .page-hero h1,
-  .draft-callout,
   .section,
   .card,
   .btn,
