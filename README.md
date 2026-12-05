@@ -1,6 +1,6 @@
 # Highlight Software
 
-Draft static site for Highlight Software, Haile Jiang’s company. Highlight Software builds customized software to manage manufacturing (production and the shop floor) and the warehouse, and deploys it on-premise at the customer’s site. Human resources is an optional supporting module. The system is not hosted in the cloud.
+Draft static site for Highlight Software, Haile Jiang’s one-person company. He builds customized software to manage manufacturing (production and the shop floor) and the warehouse, and deploys it on-premise at the customer’s site. Human resources is an optional supporting module. The system is not hosted in the cloud.
 
 GitHub Pages serves this repository from the `main` branch root. The draft is at <https://hailei-j.github.io/company-website/>.
 
@@ -8,7 +8,7 @@ Every page sends `noindex, nofollow`, and `robots.txt` disallows all crawlers. T
 
 There is no build step. The pages are HTML and one stylesheet. An empty `.nojekyll` file tells GitHub Pages to serve the files as they are. The design is a light theme: near-white background, dark text, and one deep green accent.
 
-Contact Haile Jiang at [haileiluke@gmail.com](mailto:haileiluke@gmail.com) or 778-846-3336. The company is in the Lower Mainland, BC, Canada. The site has no street address and no contact form.
+Contact Haile Jiang at [haileiluke@gmail.com](mailto:haileiluke@gmail.com) or 778-846-3337. The company is in the Lower Mainland, BC, Canada. The site has no street address and no contact form.
 
 ## Pages
 
